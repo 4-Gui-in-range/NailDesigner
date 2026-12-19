@@ -63,7 +63,7 @@ function HomePage() {
               <p className="text-xl md:text-2xl text-background/90 leading-relaxed mb-8 max-w-xl">
                 Transforme suas unhas em obras de arte. Autoestima e confiança começam nos pequenos detalhes que fazem toda a diferença.
               </p>
-              <Link to="/contact">
+              <Link to="/agendar">
                 <Button className="bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-200 active:scale-[0.98] text-lg px-8 py-6 rounded-xl font-semibold">
                   Agendar Agora
                 </Button>

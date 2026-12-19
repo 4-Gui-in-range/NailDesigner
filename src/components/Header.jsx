@@ -12,7 +12,8 @@ function Header() {
     { path: '/', label: 'Home' },
     { path: '/services', label: 'Serviços' },
     { path: '/about', label: 'Sobre' },
-    { path: '/contact', label: 'Contato' }
+    { path: '/contact', label: 'Contato' },
+    { path: '/agendar', label: 'Agendar' },
   ];
 
   const isActive = (path) => location.pathname === path;
