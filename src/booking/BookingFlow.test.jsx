@@ -44,7 +44,7 @@ describe('BookingFlow', () => {
 
     await chooseServiceAndDate(user, api);
 
-    await user.click(await screen.findByRole('button', { name: /09:00/ }));
+    await user.click(await screen.findByRole('button', { name: /09:00 – 10:30/ }));
     await user.type(screen.getByLabelText('Nome'), 'Ana Silva');
     await user.type(screen.getByLabelText('WhatsApp'), '11999999999');
     await user.click(screen.getByRole('button', { name: 'Enviar solicitação' }));
@@ -80,7 +80,7 @@ describe('BookingFlow', () => {
     });
 
     await chooseServiceAndDate(user, api);
-    await user.click(await screen.findByRole('button', { name: /09:00/ }));
+    await user.click(await screen.findByRole('button', { name: /09:00 – 10:30/ }));
     await user.type(screen.getByLabelText('Nome'), 'Ana Silva');
     await user.type(screen.getByLabelText('WhatsApp'), '11999999999');
     await user.click(screen.getByRole('button', { name: 'Enviar solicitação' }));
@@ -99,7 +99,7 @@ describe('BookingFlow', () => {
     });
 
     await chooseServiceAndDate(user, api);
-    await user.click(await screen.findByRole('button', { name: /09:00/ }));
+    await user.click(await screen.findByRole('button', { name: /09:00 – 10:30/ }));
     await user.type(screen.getByLabelText('Nome'), 'Ana');
     await user.type(screen.getByLabelText('WhatsApp'), '11999999999');
     await user.click(screen.getByRole('button', { name: 'Enviar solicitação' }));

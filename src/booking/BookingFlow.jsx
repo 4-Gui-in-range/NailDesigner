@@ -4,7 +4,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { bookingApi } from '@/booking/bookingApi';
-import { bookingReducer, formatSlotClock, initialBookingState } from '@/booking/bookingReducer';
+import { bookingReducer, formatSlotRange, initialBookingState } from '@/booking/bookingReducer';
 
 export default function BookingFlow({ api = bookingApi }) {
   const [state, dispatch] = useReducer(bookingReducer, initialBookingState);
@@ -170,7 +170,7 @@ export default function BookingFlow({ api = bookingApi }) {
                   variant="secondary"
                   onClick={() => dispatch({ type: 'slot/select', slot })}
                 >
-                  {formatSlotClock(slot.starts_at)}
+                  {formatSlotRange(slot.starts_at, slot.ends_at)}
                 </Button>
               ))}
             </div>
@@ -189,7 +189,7 @@ export default function BookingFlow({ api = bookingApi }) {
             </Button>
           </div>
           <p className="text-foreground/70">
-            {state.selectedService?.name} em {formatSlotClock(state.selectedSlot?.starts_at)}
+            {state.selectedService?.name} em {formatSlotRange(state.selectedSlot?.starts_at, state.selectedSlot?.ends_at)}
           </p>
           <form className="flex max-w-lg flex-col gap-4" onSubmit={handleSubmit}>
             <div className="flex flex-col gap-2">

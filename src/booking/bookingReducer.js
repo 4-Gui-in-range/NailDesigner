@@ -89,3 +89,15 @@ export function formatSlotClock(iso) {
     timeZone: 'America/Sao_Paulo',
   }).format(new Date(iso));
 }
+
+export function formatSlotRange(startsAt, endsAt) {
+  if (!startsAt) {
+    return '';
+  }
+
+  if (!endsAt) {
+    return formatSlotClock(startsAt);
+  }
+
+  return `${formatSlotClock(startsAt)} – ${formatSlotClock(endsAt)}`;
+}
